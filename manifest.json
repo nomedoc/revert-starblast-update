@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "revert-starblast-update",
+    "version": "1.0",
+    "description": "",
+    "content_scripts": [{
+        "matches": [
+            "https://starblast.io/",
+            "https://starblast.io/?*",
+            "https://starblast.io/index.html*"
+        ],
+        "js": ["page.js", "content.js"],
+        "run_at": "document_start",
+        "world": "MAIN"
+    }]
+}
